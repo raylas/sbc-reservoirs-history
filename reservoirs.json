@@ -15,12 +15,12 @@
     "sensor_class": 94,
     "type": "Reservoir Level",
     "status": 1,
-    "last_value": 597.4,
+    "last_value": 597.41,
     "unit": "ft",
-    "time": 1797459300,
-    "last_time": "2026-12-16 14:15:00",
-    "last_time_z": "2026-12-16T22:15:00+0000",
-    "unix_timestamp": 1797463260
+    "time": 1797473700,
+    "last_time": "2026-12-16 18:15:00",
+    "last_time_z": "2026-12-17T02:15:00+0000",
+    "unix_timestamp": 1797478236
   },
   {
     "name": "Cachuma Reservoir",
@@ -38,12 +38,12 @@
     "sensor_class": 94,
     "type": "Reservoir Level",
     "status": 1,
-    "last_value": 741.58,
+    "last_value": 741.56,
     "unit": "ft",
-    "time": 1797462917,
-    "last_time": "2026-12-16 15:15:17",
-    "last_time_z": "2026-12-16T23:15:17+0000",
-    "unix_timestamp": 1797463260
+    "time": 1797478217,
+    "last_time": "2026-12-16 19:30:17",
+    "last_time_z": "2026-12-17T03:30:17+0000",
+    "unix_timestamp": 1797478236
   },
   {
     "name": "Getty Basin",
@@ -61,12 +61,12 @@
     "sensor_class": 94,
     "type": "Reservoir Level",
     "status": 1,
-    "last_value": 173.41,
+    "last_value": 173.26,
     "unit": "ft",
-    "time": 1797459489,
-    "last_time": "2026-12-16 14:18:09",
-    "last_time_z": "2026-12-16T22:18:09+0000",
-    "unix_timestamp": 1797463260
+    "time": 1797477489,
+    "last_time": "2026-12-16 19:18:09",
+    "last_time_z": "2026-12-17T03:18:09+0000",
+    "unix_timestamp": 1797478236
   },
   {
     "name": "Gibraltar Reservoir",
@@ -84,12 +84,12 @@
     "sensor_class": 94,
     "type": "Reservoir Level",
     "status": 1,
-    "last_value": "1,395.92",
+    "last_value": "1,395.94",
     "unit": "ft",
-    "time": 1797461100,
-    "last_time": "2026-12-16 14:45:00",
-    "last_time_z": "2026-12-16T22:45:00+0000",
-    "unix_timestamp": 1797463260
+    "time": 1797476400,
+    "last_time": "2026-12-16 19:00:00",
+    "last_time_z": "2026-12-17T03:00:00+0000",
+    "unix_timestamp": 1797478236
   },
   {
     "name": "Jameson Reservoir",
@@ -112,7 +112,7 @@
     "time": 1797431968,
     "last_time": "2026-12-16 06:39:28",
     "last_time_z": "2026-12-16T14:39:28+0000",
-    "unix_timestamp": 1797463260
+    "unix_timestamp": 1797478236
   },
   {
     "name": "Lake Casitas",
@@ -132,10 +132,10 @@
     "status": 1,
     "last_value": 563.08,
     "unit": "ft",
-    "time": 1797462000,
-    "last_time": "2026-12-16 15:00:00",
-    "last_time_z": "2026-12-16T23:00:00+0000",
-    "unix_timestamp": 1797463260
+    "time": 1797476400,
+    "last_time": "2026-12-16 19:00:00",
+    "last_time_z": "2026-12-17T03:00:00+0000",
+    "unix_timestamp": 1797478236
   },
   {
     "name": "Lopez Dam (SLOC)",
@@ -153,11 +153,11 @@
     "sensor_class": 94,
     "type": "Reservoir Elevation",
     "status": 1,
-    "last_value": 509.61,
+    "last_value": 509.55,
     "unit": "ft",
-    "time": 1797462727,
-    "last_time": "2026-12-16 15:12:07",
-    "last_time_z": "2026-12-16T23:12:07+0000",
-    "unix_timestamp": 1797463260
+    "time": 1797478027,
+    "last_time": "2026-12-16 19:27:07",
+    "last_time_z": "2026-12-17T03:27:07+0000",
+    "unix_timestamp": 1797478236
   }
 ]
